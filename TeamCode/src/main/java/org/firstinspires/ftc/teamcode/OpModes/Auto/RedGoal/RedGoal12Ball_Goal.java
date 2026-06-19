@@ -49,11 +49,11 @@ public class RedGoal12Ball_Goal extends AutoBase {
     public static Pose scoreMid = new Pose(56.5, 100, Math.toRadians(-110)).mirror();
     public static Pose scoreMidCp = new Pose(51, 59.5).mirror();
 
-    public static Pose toGrabClose = new Pose(42, 85, Math.toRadians(180)).mirror();
-    public static Pose grabClose = new Pose(30, 85, Math.toRadians(180)).mirror();
-    public static Pose scoreClose = new Pose(60, 89, Math.toRadians(270)).mirror();
+    public static Pose toGrabClose = new Pose(36, 87, Math.toRadians(180)).mirror();
+    public static Pose grabClose = new Pose(30, 87, Math.toRadians(180)).mirror();
+    public static Pose scoreClose = new Pose(60, 87, Math.toRadians(270)).mirror();
     public static Pose scoreCloseCP = new Pose(44.5, 82.5).mirror();
-    public static Pose grabFar = new Pose(30, 34.5, Math.toRadians(182)).mirror();
+    public static Pose grabFar = new Pose(32, 34.5, Math.toRadians(90)).mirror();
     public static Pose grabFarCP1 = new Pose(61, 38.5).mirror();
     public static Pose grabFarCP2 = new Pose(57, 37.5).mirror();
     public static Pose grabFarCP3 = new Pose(45, 30).mirror();
